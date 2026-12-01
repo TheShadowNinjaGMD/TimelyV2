@@ -4,6 +4,13 @@
 
 # Timely
 
+<!-- badges:begin -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Top language](https://img.shields.io/github/languages/top/TheShadowNinjaGMD/TimelyV2)
+[![Stars](https://img.shields.io/github/stars/TheShadowNinjaGMD/TimelyV2?style=flat)](https://github.com/TheShadowNinjaGMD/TimelyV2/stargazers)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://theshadowninjagmd.github.io/TimelyV2/)
+<!-- badges:end -->
+
 **A free, minimal timer, stopwatch and Pomodoro study timer for the web.**<br>
 Fast, accessible and installable. No sign-up, no tracking, no dependencies.
 
@@ -151,3 +158,22 @@ Made by [@TheShadowNinjaGMD](https://github.com/TheShadowNinjaGMD). Released und
 - Liquid Glass WebGL effect: [ybouane/liquidglass](https://github.com/ybouane/liquidglass), MIT.
 - Icons are original outline glyphs drawn in the style of Apple's SF Symbols. Apple's actual SF Symbols are licensed for use in apps on Apple platforms and cannot be redistributed on the web.
 - Interface follows Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) in spirit; Timely is not affiliated with Apple.
+
+<!-- license:begin -->
+## License
+
+Released under the [MIT License](LICENSE).
+<!-- license:end -->
+
+<!-- more-projects:begin -->
+## Check Out My Other Projects
+
+| Project | Type |
+|---|---|
+| [SwiftNote](https://github.com/TheShadowNinjaGMD/SwiftNote) | macOS app |
+| [Timely.app](https://github.com/TheShadowNinjaGMD/Timely.app) | Web app |
+| [cobra-chess](https://github.com/TheShadowNinjaGMD/cobra-chess) | Chess tool |
+| [Focus-Shade](https://github.com/TheShadowNinjaGMD/Focus-Shade) | macOS app |
+| [remindersmenubar](https://github.com/TheShadowNinjaGMD/remindersmenubar) | macOS app |
+| [All projects](https://theshadowninjagmd.github.io/) | Portfolio |
+<!-- more-projects:end -->
