@@ -14,6 +14,43 @@
 try{var s=JSON.parse(localStorage.getItem("timely.v2")||"{}"),d=document.documentElement;if(s.scheme&&s.scheme!=="auto")d.dataset.scheme=s.scheme;if(s.theme)d.dataset.theme=s.theme;if(s.style==="standard")d.dataset.style="standard";if(s.theme==="custom"&&s.custom){d.style.setProperty("--accent",s.custom.accent);d.style.setProperty("--on-accent",s.custom.on)}}catch(e){}
 </script>
 <link rel="stylesheet" href="style.css">
+<!-- seo:begin -->
+<link rel="canonical" href="https://theshadowninjagmd.github.io/TimelyV2/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheShadowNinjaGMD">
+<meta property="og:title" content="Timely – Free Online Timer, Stopwatch &amp; Pomodoro Timer">
+<meta property="og:description" content="Timely is a free, fast, accessible timer, stopwatch and Pomodoro app.">
+<meta property="og:url" content="https://theshadowninjagmd.github.io/TimelyV2/">
+<meta property="og:image" content="https://theshadowninjagmd.github.io/og-image.png">
+<meta property="og:image:alt" content="Timely V2 – by TheShadowNinjaGMD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Timely – Free Online Timer, Stopwatch &amp; Pomodoro Timer">
+<meta name="twitter:description" content="Timely is a free, fast, accessible timer, stopwatch and Pomodoro app.">
+<meta name="twitter:image" content="https://theshadowninjagmd.github.io/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Timely V2",
+  "description": "Timely is a free, fast, accessible timer, stopwatch and Pomodoro app.",
+  "url": "https://theshadowninjagmd.github.io/TimelyV2/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "codeRepository": "https://github.com/TheShadowNinjaGMD/TimelyV2",
+  "author": {
+    "@type": "Person",
+    "name": "TheShadowNinjaGMD",
+    "url": "https://theshadowninjagmd.github.io/"
+  }
+}
+</script>
+<!-- seo:end -->
 </head>
 <body>
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -88,5 +125,9 @@ try{var s=JSON.parse(localStorage.getItem("timely.v2")||"{}"),d=document.documen
 <script src="liquidglass.min.js" defer></script>
 <script src="script.js" defer></script>
 <script src="timely-fixes.js" defer></script>
+<!-- seo-footer:begin -->
+<style>.seo-footer{margin:48px 0 0;padding:18px 16px;text-align:center;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#6b6a63;border-top:1px solid rgba(127,127,127,.25)}.seo-footer a{color:#c96442;text-decoration:none;font-weight:600}.seo-footer a:hover{text-decoration:underline}@media (prefers-color-scheme:dark){.seo-footer{color:#a8a69c}.seo-footer a{color:#d97757}}</style>
+<footer class="seo-footer">Built by <a href="https://github.com/TheShadowNinjaGMD" rel="noopener">TheShadowNinjaGMD</a> &middot; Check out my other projects &rarr; <a href="https://theshadowninjagmd.github.io/">theshadowninjagmd.github.io</a></footer>
+<!-- seo-footer:end -->
 </body>
 </html>
