@@ -1,3 +1,1 @@
-<script>
-try{var s=JSON.parse(localStorage.getItem("timely.v2")||"{}"),d=document.documentElement;if(s.scheme&&s.scheme!=="auto")d.dataset.scheme=s.scheme;if(s.theme)d.dataset.theme=s.theme;if(s.style==="standard")d.dataset.style="standard";if(s.theme==="custom"&&s.custom){d.style.setProperty("--accent",s.custom.accent);d.style.setProperty("--on-accent",s.custom.on)}}catch(e){}
-</script>
+
