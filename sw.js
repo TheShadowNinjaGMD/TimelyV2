@@ -1,7 +1,7 @@
 /* Timely service worker: instant repeat loads and offline use.
    Stale-while-revalidate for the app shell; audio is left to the browser. */
-const CACHE = "timely-v3";
-const SHELL = ["./", "index.html", "style.css", "script.js", "favicon.svg", "manifest.webmanifest", "assets/icon-192.png"];
+const CACHE = "timely-v4";
+const SHELL = ["./", "index.html", "style.css", "script.js", "favicon.svg", "manifest.webmanifest", "assets/icon-192.png", "liquidglass.min.js", "vendor/liquidglass.min.js"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
